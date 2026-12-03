@@ -1,282 +1,144 @@
-🟡 QOS Firmware
+QOS Firmware
 
-<h3 align="center">A Smarter Way to Experience 3D Printing.</h3>
 <p align="center">
-  <img src="assets/qos-banner.png" width="100%" alt="QOS Firmware Banner">
+  <img src="assets/qos-logo.png" alt="QOS Logo" width="160">
+</p>
+<h3 align="center">Redefining the 3D Printing Experience.</h3>
+<p align="center">
+  An independently developed firmware project for the Anycubic Kobra 2 Neo.
 </p>
 <p align="center">
-  <b>Precision • Intelligence • Automation • Performance</b>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-QOS-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=black">
-  <img src="https://img.shields.io/badge/PLATFORM-Raspberry%20Pi%205-red?style=for-the-badge&logo=raspberrypi&logoColor=white">
-  <img src="https://img.shields.io/badge/PRINTER-Kobra%202%20Neo-orange?style=for-the-badge">
-  <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-blue?style=for-the-badge">
-</p>
-<p align="center">
-  <a href="#-about-qos">About</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-compatibility">Compatibility</a> •
-  <a href="#-installation">Installation</a> •
-  <a href="#-downloads">Downloads</a> •
-  <a href="#-roadmap">Roadmap</a>
+  <a href="ADD_OFFICIAL_WEBSITE_URL">Official Website</a>
+  &nbsp; | &nbsp;
+  <a href="ADD_GITHUB_RELEASES_URL">Downloads</a>
+  &nbsp; | &nbsp;
+  <a href="#features">Features</a>
+  &nbsp; | &nbsp;
+  <a href="#compatibility">Compatibility</a>
 </p>
 
 ⸻
 
-⚡ About QOS
+Overview
 
-QOS is an independent 3D printer software and firmware ecosystem designed to bring intelligent control, advanced calibration, and a more refined printing experience to the Anycubic Kobra 2 Neo.
+QOS is a custom firmware project focused on bringing a more refined, intelligent, and reliable 3D printing experience to the Anycubic Kobra 2 Neo.
 
-Built around the existing printer architecture, QOS aims to improve the way users interact with, configure, monitor, and optimize their 3D printers.
+The project focuses on improving printer functionality, calibration workflows, filament management, printing consistency, and overall usability.
 
-The project focuses on combining intelligent software features, automated workflows, and an intuitive interface without unnecessarily replacing the printer’s original hardware ecosystem.
+QOS is being developed with a strong emphasis on precision, performance, and maintaining compatibility with the target printer hardware.
 
-Our goal: Make advanced 3D printing technology accessible, intelligent, and easier to use.
+The objective is to make advanced 3D printing functionality more accessible without compromising the original printer experience.
 
-✨ Features
+Project Status
 
-The following are major development areas of QOS. Individual feature availability depends on the current software release.
+QOS is actively under development. The project is continuously being refined, tested, and improved, with new functionality and optimizations being introduced progressively.
 
-<table>
-<tr>
-<td width="50%">
+Features
 
-🎯 Intelligent Calibration
+The primary development areas include:
 
-* Automated calibration workflows
-* Calibration management
-* Bed mesh optimization
-* First-layer consistency
+Area	Description
+Calibration	Improved calibration workflows and management
+Bed Leveling	Bed mesh and first-layer optimization
+Filament Management	Intelligent filament compensation
+Flow Optimization	Better extrusion and flow management
+Thermal Management	Temperature and cooling optimization
+Printer Control	Improved printer management and usability
+User Interface	A modern and consistent QOS experience
+Connectivity	Support for the printer’s available connection ports
 
-</td>
-<td width="50%">
+Feature availability may vary between development builds and official releases.
 
-🧵 Filament Intelligence
+Compatibility
 
-* Filament compensation
-* Material-aware optimization
-* Flow management
-* Extrusion consistency
+Primary target: Anycubic Kobra 2 Neo
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+Component	Target
+Printer	Anycubic Kobra 2 Neo
+Motherboard	TriGorilla 4.0.1
+Connection Support	Both supported printer ports
+Firmware	QOS
 
-🌡️ Thermal Management
+Compatibility with other printer models and motherboard revisions has not been established.
 
-* Temperature management
-* Cooling optimization
-* Material-specific settings
-* Printing stability
+Firmware Downloads
 
-</td>
-<td width="50%">
-
-⚙️ Smart Printing
-
-* Print optimization
-* Improved workflow management
-* Configuration management
-* Printer monitoring
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-🖥️ Modern Interface
-
-* Custom QOS visual identity
-* Smooth animations
-* Intuitive navigation
-* Modern user experience
-
-</td>
-<td width="50%">
-
-🔌 Connectivity
-
-* Supported printer connection ports
-* Communication management
-* Connection monitoring
-* Raspberry Pi integration
-
-</td>
-</tr>
-</table>
-
-⸻
-
-🖥️ System Architecture
-
-QOS currently uses a companion-computing architecture.
-
-flowchart TD
-    A["Raspberry Pi 5"] --> B["QOS Application"]
-    B --> C["Printer Communication Layer"]
-    C --> D["Supported Connection Port"]
-    D --> E["Anycubic Kobra 2 Neo"]
-    E --> F["TriGorilla 4.0.1"]
-    F --> G["Original Printer Firmware"]
-    G --> H["Printer Hardware"]
-
-Architecture Highlights
-
-* Raspberry Pi 5 runs the QOS application.
-* The original printer motherboard remains in use.
-* QOS communicates through its existing supported printer protocol.
-* The current configuration does not require Klipper or Moonraker.
-
-⸻
-
-🖨️ Compatibility
-
-Hardware	Compatibility
-Anycubic Kobra 2 Neo	Primary target
-TriGorilla 4.0.1	Target motherboard
-Raspberry Pi 5	Companion platform
-Other printer models	Not yet verified
-
-Connection Support
-
-QOS is designed to support both connection ports available in the current project.
-
-Connection	Status
-Port 1	Verify against current release
-Port 2	Verify against current release
-
-Refer to the release documentation for the exact port identifiers and configuration instructions.
-
-⸻
-
-🚀 Installation
-
-Requirements
-
-* Anycubic Kobra 2 Neo
-* Compatible TriGorilla motherboard
-* Raspberry Pi 5
-* Supported connection cable
-* Compatible QOS release package
-
-Getting Started
-
-1. Download QOS
-
-Visit the official releases page:
-
-2. Prepare the Raspberry Pi
-
-Set up the Raspberry Pi 5 according to the installation instructions supplied with your QOS release.
-
-3. Connect Your Printer
-
-Connect the Raspberry Pi to the printer through one of the supported connection ports.
-
-4. Configure QOS
-
-Follow the configuration instructions included in the release package.
-
-5. Launch QOS
-
-Start the application and verify that printer communication is working correctly.
-
-⚠️ Always follow the installation instructions for your specific release. Do not flash an unrelated binary onto the printer motherboard.
-
-⸻
-
-📦 Downloads
+Official QOS firmware packages will be distributed through the project’s GitHub Releases.
 
 <p align="center">
-  <a href="REPLACE_WITH_GITHUB_RELEASES_URL">
-    <img src="https://img.shields.io/badge/GET%20QOS-LATEST%20RELEASE-yellow?style=for-the-badge&logo=github&logoColor=black">
+  <a href="ADD_GITHUB_RELEASES_URL">
+    <strong>Download QOS Firmware</strong>
   </a>
 </p>
 
-Package	Description
-QOS Release	Official published release package
-Release Notes	Changes and improvements
-Installation Guide	Setup and installation instructions
+Each release should include its corresponding firmware package, version information, changes, and installation instructions.
 
-All official packages should be published through GitHub Releases.
+Only use firmware packages published through the official project repository.
 
-⸻
+Installation
 
-🗺️ Roadmap
+Installation instructions will be maintained alongside the corresponding firmware releases.
 
-Our development direction includes:
+Before installation:
 
-* [ ]	Advanced calibration management
-* [ ]	Improved bed mesh handling
-* [ ]	Intelligent filament compensation
-* [ ]	Adaptive flow optimization
-* [ ]	Advanced thermal management
-* [ ]	Improved cooling control
-* [ ]	Material-specific optimization
-* [ ]	Enhanced printer monitoring
-* [ ]	Expanded printer compatibility
-* [ ]	Improved user experience
-* [ ]	Additional automation capabilities
+1. Verify your printer model and motherboard.
+2. Download the appropriate QOS release.
+3. Review the release-specific installation instructions.
+4. Follow the recommended installation procedure.
+5. Verify printer functionality after installation.
 
-Roadmap items represent development goals, not guaranteed release dates.
+Always preserve a backup of the original firmware and configuration where possible.
 
-⸻
+Development
 
-🛠️ Development
-
-QOS is an evolving software project.
+QOS development follows an iterative approach focused on improving existing functionality while introducing new capabilities.
 
 Development priorities include:
 
-* Maintaining existing functionality.
-* Improving software reliability.
-* Making calibration more consistent.
-* Optimizing printer communication.
-* Improving the overall user experience.
-* Testing changes before release.
+* Firmware stability and reliability.
+* Calibration accuracy.
+* Improved printing consistency.
+* Filament and flow optimization.
+* Better hardware compatibility.
+* Performance improvements.
+* Continuous testing and refinement.
 
-Contributions and reproducible bug reports are welcome.
+Existing functionality is intended to be preserved as the project evolves.
 
-Reporting Issues
+Project Website
 
-When reporting an issue, include:
+The official QOS website will serve as the central destination for firmware downloads, project information, release announcements, and future documentation.
 
-* Printer model and motherboard revision.
-* QOS release version.
-* Raspberry Pi operating system.
-* Connection port used.
-* Steps to reproduce the issue.
-* Relevant error logs or screenshots.
+Website: ADD_OFFICIAL_WEBSITE_URL
 
-⸻
+Screenshots & Media
 
-⚠️ Disclaimer
+Project screenshots, interface previews, and demonstration videos will be added as the visual presentation of QOS develops.
 
-QOS is an independent development project and is not affiliated with, endorsed by, or officially supported by Anycubic.
+Maintainer
+
+Protkarsh
+
+Creator and maintainer of the QOS Firmware project.
+
+Disclaimer
+
+QOS is an independent project and is not affiliated with, endorsed by, or officially supported by Anycubic.
 
 Anycubic and Kobra 2 Neo are trademarks of their respective owners.
 
-Always verify release compatibility before installing software or firmware.
+Users should verify hardware compatibility and follow the appropriate installation instructions before installing firmware.
 
-⸻
+License
 
-📄 License
-
-See the repository’s LICENSE file for the applicable licensing terms.
+Refer to the repository’s LICENSE file for the applicable licensing terms.
 
 ⸻
 
 <p align="center">
-  <img src="assets/qos-logo.png" width="100" alt="QOS">
-</p>
-<h2 align="center">QOS</h2>
-<p align="center">
-  <b>Beyond Standard Printing.</b>
+  <strong>QOS</strong>
   <br>
-  Built for precision. Designed for possibilities.
-</p>
-<p align="center">
-  <sub>Independent project • Built for the maker community</sub>
+  Precision in Every Layer.
+  <br><br>
+  <sub>Continuously evolving. Built with purpose.</sub>
 </p>
