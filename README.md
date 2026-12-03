@@ -1,19 +1,22 @@
 QOS Firmware
 
 <p align="center">
-  <img src="assets/qos-logo.png" alt="QOS Logo" width="160">
+  <img src="assets/qos-logo.png" alt="QOS Logo" width="150">
 </p>
-<h3 align="center">Redefining the 3D Printing Experience.</h3>
+<h2 align="center">QOS — Precision Beyond Printing.</h2>
 <p align="center">
-  An independently developed firmware project for the Anycubic Kobra 2 Neo.
+  <strong>An independent firmware project built to improve the 3D printing experience.</strong>
 </p>
 <p align="center">
-  <a href="ADD_OFFICIAL_WEBSITE_URL">Official Website</a>
-  &nbsp; | &nbsp;
-  <a href="ADD_GITHUB_RELEASES_URL">Downloads</a>
-  &nbsp; | &nbsp;
-  <a href="#features">Features</a>
-  &nbsp; | &nbsp;
+  <img src="https://img.shields.io/badge/QOS-Firmware-FFD43B?style=for-the-badge&labelColor=151515">
+  <img src="https://img.shields.io/badge/Platform-3D%20Printing-E58A36?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Development-Active-20A67A?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Target-Kobra%202%20Neo-4488DD?style=for-the-badge">
+</p>
+<p align="center">
+  <a href="ADD_WEBSITE_URL">Official Website</a> &nbsp; • &nbsp;
+  <a href="ADD_RELEASES_URL">Latest Releases</a> &nbsp; • &nbsp;
+  <a href="#features">Features</a> &nbsp; • &nbsp;
   <a href="#compatibility">Compatibility</a>
 </p>
 
@@ -21,105 +24,111 @@ QOS Firmware
 
 Overview
 
-QOS is a custom firmware project focused on bringing a more refined, intelligent, and reliable 3D printing experience to the Anycubic Kobra 2 Neo.
+<table>
+<tr>
+<td>
 
-The project focuses on improving printer functionality, calibration workflows, filament management, printing consistency, and overall usability.
+A new approach to 3D printing.
 
-QOS is being developed with a strong emphasis on precision, performance, and maintaining compatibility with the target printer hardware.
+QOS is an independently developed firmware project focused on bringing improved control, intelligent optimization, and a more refined printing experience to the Anycubic Kobra 2 Neo.
 
-The objective is to make advanced 3D printing functionality more accessible without compromising the original printer experience.
+From calibration accuracy to filament compensation, QOS is being developed with one objective: making everyday 3D printing more consistent, capable, and accessible.
+
+</td>
+</tr>
+</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/PRECISION-FFD43B?style=flat-square&labelColor=151515">
+  <img src="https://img.shields.io/badge/OPTIMIZATION-36A3D9?style=flat-square&labelColor=151515">
+  <img src="https://img.shields.io/badge/INTELLIGENCE-AB78DB?style=flat-square&labelColor=151515">
+  <img src="https://img.shields.io/badge/RELIABILITY-20A67A?style=flat-square&labelColor=151515">
+</p>
 
 Project Status
 
-QOS is actively under development. The project is continuously being refined, tested, and improved, with new functionality and optimizations being introduced progressively.
+<img src="https://img.shields.io/badge/Status-Actively%20Developed-20A67A?style=flat-square">
+
+QOS is continuously evolving through development, testing, and refinement. Existing functionality is intended to remain intact while new improvements and capabilities are introduced.
 
 Features
 
-The primary development areas include:
-
-Area	Description
-Calibration	Improved calibration workflows and management
-Bed Leveling	Bed mesh and first-layer optimization
-Filament Management	Intelligent filament compensation
-Flow Optimization	Better extrusion and flow management
+Development Area	Focus
+Calibration	Improved calibration workflows
+Bed Leveling	Mesh management and first-layer consistency
+Filament Intelligence	Filament compensation
+Flow Optimization	Extrusion and flow management
 Thermal Management	Temperature and cooling optimization
-Printer Control	Improved printer management and usability
-User Interface	A modern and consistent QOS experience
-Connectivity	Support for the printer’s available connection ports
+Printer Control	Improved printer management
+User Experience	Modern interface and smoother interactions
+Connectivity	Both supported printer connection ports
 
-Feature availability may vary between development builds and official releases.
+Feature availability depends on the actual published firmware release.
 
 Compatibility
 
-Primary target: Anycubic Kobra 2 Neo
+<p align="center">
+  <img src="https://img.shields.io/badge/ANYCUBIC-KOBRA%202%20NEO-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/MAINBOARD-TRIGORILLA%204.0.1-blue?style=for-the-badge">
+</p>
 
-Component	Target
+Hardware	Target
 Printer	Anycubic Kobra 2 Neo
-Motherboard	TriGorilla 4.0.1
-Connection Support	Both supported printer ports
-Firmware	QOS
+Mainboard	TriGorilla 4.0.1
+Connection	Both supported ports
 
-Compatibility with other printer models and motherboard revisions has not been established.
+Other printer models and motherboard revisions require separate compatibility verification.
 
-Firmware Downloads
-
-Official QOS firmware packages will be distributed through the project’s GitHub Releases.
+Downloads
 
 <p align="center">
-  <a href="ADD_GITHUB_RELEASES_URL">
-    <strong>Download QOS Firmware</strong>
+  <a href="ADD_RELEASES_URL">
+    <img src="https://img.shields.io/badge/DOWNLOAD-QOS%20FIRMWARE-FFD43B?style=for-the-badge&logo=github&logoColor=black">
   </a>
 </p>
 
-Each release should include its corresponding firmware package, version information, changes, and installation instructions.
-
-Only use firmware packages published through the official project repository.
+Official firmware packages, version information, and release notes will be published through GitHub Releases.
 
 Installation
 
-Installation instructions will be maintained alongside the corresponding firmware releases.
-
-Before installation:
-
-1. Verify your printer model and motherboard.
+1. Verify your printer model and motherboard revision.
 2. Download the appropriate QOS release.
-3. Review the release-specific installation instructions.
-4. Follow the recommended installation procedure.
+3. Read the release-specific installation instructions.
+4. Follow the recommended flashing procedure.
 5. Verify printer functionality after installation.
 
-Always preserve a backup of the original firmware and configuration where possible.
+Always preserve your original firmware and configuration where possible.
 
-Development
+Development Roadmap
 
-QOS development follows an iterative approach focused on improving existing functionality while introducing new capabilities.
+QOS development focuses on continuous improvement across several areas:
 
-Development priorities include:
+* [ ]	Advanced calibration workflows
+* [ ]	Improved bed mesh management
+* [ ]	Intelligent filament compensation
+* [ ]	Adaptive flow optimization
+* [ ]	Thermal and cooling improvements
+* [ ]	Enhanced printing consistency
+* [ ]	Expanded material optimization
+* [ ]	Additional interface improvements
+* [ ]	Further hardware compatibility
 
-* Firmware stability and reliability.
-* Calibration accuracy.
-* Improved printing consistency.
-* Filament and flow optimization.
-* Better hardware compatibility.
-* Performance improvements.
-* Continuous testing and refinement.
+These are development goals, not claims of currently released functionality.
 
-Existing functionality is intended to be preserved as the project evolves.
+Official Website
 
-Project Website
+The QOS website will serve as the central platform for firmware downloads, release announcements, project information, and future documentation.
 
-The official QOS website will serve as the central destination for firmware downloads, project information, release announcements, and future documentation.
-
-Website: ADD_OFFICIAL_WEBSITE_URL
-
-Screenshots & Media
-
-Project screenshots, interface previews, and demonstration videos will be added as the visual presentation of QOS develops.
+<p align="center">
+  <a href="ADD_WEBSITE_URL">
+    <img src="https://img.shields.io/badge/VISIT-QOS%20OFFICIAL%20WEBSITE-202020?style=for-the-badge&logo=googlechrome&logoColor=white">
+  </a>
+</p>
 
 Maintainer
 
 Protkarsh
 
-Creator and maintainer of the QOS Firmware project.
+Creator and maintainer of QOS Firmware.
 
 Disclaimer
 
@@ -127,18 +136,16 @@ QOS is an independent project and is not affiliated with, endorsed by, or offici
 
 Anycubic and Kobra 2 Neo are trademarks of their respective owners.
 
-Users should verify hardware compatibility and follow the appropriate installation instructions before installing firmware.
-
 License
 
-Refer to the repository’s LICENSE file for the applicable licensing terms.
+Refer to the repository’s LICENSE file for applicable licensing terms.
 
 ⸻
 
 <p align="center">
   <strong>QOS</strong>
   <br>
-  Precision in Every Layer.
+  <sub>Precision in Every Layer. Innovation in Every Improvement.</sub>
   <br><br>
-  <sub>Continuously evolving. Built with purpose.</sub>
+  <img src="https://img.shields.io/badge/BUILT-FOR%20MAKERS-FFD43B?style=flat-square&labelColor=151515">
 </p>
